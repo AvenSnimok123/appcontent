@@ -1,0 +1,6 @@
+{
+  "type":"image",
+  "filename":"testimage.png",
+  "link":"https://google.com",
+  "allowHide":false
+}
