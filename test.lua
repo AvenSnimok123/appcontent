@@ -1,1 +1,1 @@
-return 'Hello, world!'
+Git.text = 'Successful!'
